@@ -40,7 +40,7 @@ function Install-Jinn {
     $ProgressPreference = 'SilentlyContinue'
 
     $repo = 'https://github.com/Qonsult1001/jinn'
-    $publishedVersion = 'v0.1.0-factory'   # filled in when a release is published
+    $publishedVersion = 'v0.1.1-factory'   # filled in when a release is published
 
     # ---- small helpers -------------------------------------------------------
 
